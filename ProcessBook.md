@@ -1,0 +1,27 @@
+Date	        Activity
+1-6-2015	Problem statement and reformatting data
+2-6-2015	Working on visualizations; understanding how they are scripted and how my data can be implemented.                                 
+3-6-2015	Calculate the parameters: size/cost, size per population, generated electricity per year
+4-6-2015	Define design, make sketches, make transition working, implement 2 dropdown menu's. 
+5-6-2015	
+6-6-2015	
+7-6-2015	
+8-6-2015	
+9-6-2015	
+10-6-2015	
+11-6-2015	
+12-6-2015	
+13-6-2015	
+14-6-2015	
+15-6-2015	
+16-6-2015	
+17-6-2015	
+18-6-2015	
+19-6-2015	
+20-6-2015	
+21-6-2015	
+22-6-2015	
+23-6-2015	
+24-6-2015	
+25-6-2015	
+26-6-2015	
