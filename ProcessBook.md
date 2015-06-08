@@ -9,10 +9,10 @@ Date: Activity
 4-6-2015: Define design, make sketches, make transition working, implement 2 dropdown menu's. 
 
 
-5-6-2015	
-6-6-2015	
-7-6-2015	
-8-6-2015	
+5-6-2015: Presentation, make US map more functional. 	
+6-6-2015: Try getting line graphs	
+7-6-2015: More trying to get line graphs working	
+8-6-2015: Line graphs working for each state, next step: for each data (the 3 types).	
 9-6-2015	
 10-6-2015	
 11-6-2015	
