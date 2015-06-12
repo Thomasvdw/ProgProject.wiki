@@ -21,8 +21,15 @@ Date: Activity
 
 10-6-2015: Rewritten line graph codes to work with all data, added functionality to make it easier to compare between states. Cost/size looks really good! Rewrote JavaScript so the same function is called for each of the line graphs, only changing which data to use. 
 
-11-6-2015	
-12-6-2015	
+11-6-2015: Code reviewed by Bobby; 
+
+- Fix magic numbers; 
+- if code is outcommented, erase it or use it;
+- put svg as a global drawing area and use function to draw in it. 
+- make sure that dense codeblocks are seperated by enters, to make it more readable;
+
+12-6-2015: Fixed errors when switching between views, and made the legend of the map easier to read and more attractive. 
+
 13-6-2015	
 14-6-2015	
 15-6-2015	
