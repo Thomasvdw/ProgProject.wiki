@@ -30,10 +30,14 @@ Date: Activity
 
 12-6-2015: Fixed errors when switching between views, and made the legend of the map easier to read and more attractive. 
 
-13-6-2015	
-14-6-2015	
-15-6-2015	
-16-6-2015	
+13-6-2015: No changes. 
+
+14-6-2015: Worked on lines, some not showing correctly. 
+
+15-6-2015: Fixed first few things based on comments of friday's presentation. 
+
+16-6-2015: color coding and legend in map, as well as showing the data in line graph and easier switching between views. Fixed some bugs in line graphs, still some bugs in 'cost/size' graph-view. 
+
 17-6-2015	
 18-6-2015	
 19-6-2015	
