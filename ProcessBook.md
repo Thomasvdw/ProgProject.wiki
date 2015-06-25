@@ -38,13 +38,21 @@ Date: Activity
 
 16-6-2015: color coding and legend in map, as well as showing the data in line graph and easier switching between views. Fixed some bugs in line graphs, still some bugs in 'cost/size' graph-view. 
 
-17-6-2015	
-18-6-2015	
-19-6-2015	
-20-6-2015	
-21-6-2015	
-22-6-2015	
-23-6-2015	
-24-6-2015	
-25-6-2015	
-26-6-2015	
+17-6-2015: Fixed bugs in cost/size graph, by filtering function
+
+18-6-2015: Optimized filtering function, no longer errors after multiple drawings.
+
+19-6-2015: presentation, fix minor bugs in line graphs, add legend to map-view drawings. 
+
+20-6-2015: - 	
+21-6-2015: -
+
+22-6-2015: Fix some minor bugs, fix play/pause/reset button in map-view	
+
+23-6-2015: All-around code quality fixing, add comments and remove obsolete parts
+
+24-6-2015: Write introduction text, references, add story-telling aspect, writing report
+
+25-6-2015: Removed all magic numbers, writing report. 
+
+26-6-2015: 
