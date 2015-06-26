@@ -55,4 +55,4 @@ Date: Activity
 
 25-6-2015: Removed all magic numbers, writing report. 
 
-26-6-2015: 
+26-6-2015: Last changes to report, make sure repository is up-to-date and clean.
